@@ -49,7 +49,7 @@ func (v NotesView) DrawOn(gc *gg.Context) {
 	yscale := float64(gc.Height()) / float64(stats.Highest-stats.Lowest+1)
 
 	bar := 0
-	for x := 0.0; x < float64(gc.Width()); x += pixelsPerWholeNote / 4.0 {
+	for x := 0.0; x <= float64(gc.Width()); x += pixelsPerWholeNote / 4.0 {
 		if bar == 4 {
 			gc.SetRGB(200/256.0, 0.0, 0.0) // redish
 			bar = 0
